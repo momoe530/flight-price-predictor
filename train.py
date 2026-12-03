@@ -70,6 +70,6 @@ r2 = r2_score(y_test, preds)
 mae = mean_absolute_error(y_test, preds)
 print(f"R2 Score: {r2:.4f}")
 print(f"MAE: {mae:.2f}")
-
+MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
 joblib.dump(pipeline, MODEL_PATH)
 print(f"Saved model to: {MODEL_PATH}")
